@@ -61,7 +61,7 @@ Nous mettons en place des mesures de sécurité pour protéger vos informations 
 - Chiffrement des communications (HTTPS)  
 - Stockage sécurisé des données locales  
 - Aucun transfert non autorisé  
-- Aucune base de données externe contenant vos abonnements
+- Vos abonnements sont stockés dans une base de données sécurisée, hébergée sur Google Cloud, accessible uniquement par le backend de l’application et exclusivement rattachée à votre compte
 
 Vos données ne sont jamais accessibles à d’autres utilisateurs.
 
