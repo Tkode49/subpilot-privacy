@@ -1,10 +1,10 @@
 
 
-# **Politique de Confidentialité — SubPilot**  
+# **Politique de Confidentialité — AboOptiz**  
 Dernière mise à jour : 06/07/2026
 
 ## **1. Introduction**  
-SubPilot (« l’Application ») est une application permettant aux utilisateurs de visualiser et gérer leurs abonnements numériques, en commençant par les abonnements Google Play.  
+AboOptiz (« l’Application ») est une application permettant aux utilisateurs de visualiser et gérer leurs abonnements numériques, en commençant par les abonnements Google Play.  
 Nous accordons une grande importance à la protection de vos données personnelles. Cette politique explique quelles données sont collectées, comment elles sont utilisées, et quels sont vos droits.
 
 ---
@@ -12,7 +12,7 @@ Nous accordons une grande importance à la protection de vos données personnell
 # **2. Données collectées**
 
 ## **2.1 Données fournies par Google Play**  
-Lorsque vous vous connectez avec votre compte Google, SubPilot accède aux informations suivantes :
+Lorsque vous vous connectez avec votre compte Google, AboOptiz accède aux informations suivantes :
 
 - Identifiant Google (ID unique)  
 - Liste de vos abonnements Google Play  
@@ -49,7 +49,7 @@ Nous **ne partageons jamais** vos données avec des tiers.
 
 # **4. Partage des données**
 
-SubPilot **ne partage aucune donnée personnelle** avec des tiers.  
+AboOptiz **ne partage aucune donnée personnelle** avec des tiers.  
 Les données restent strictement entre vous, l’application, et Google Play (qui fournit les informations).
 
 ---
@@ -74,13 +74,13 @@ Vous pouvez supprimer vos données à tout moment en :
 - Désinstallant l’application  
 - Révoquant l’accès Google dans votre compte Google (section « Applications avec accès à votre compte »)
 
-Une fois révoquées, SubPilot ne peut plus accéder à vos abonnements.
+Une fois révoquées, AboOptiz ne peut plus accéder à vos abonnements.
 
 ---
 
 # **7. Enfants et mineurs**
 
-SubPilot n’est **pas destinée aux enfants**.  
+AboOptiz n’est **pas destinée aux enfants**.  
 Aucune donnée spécifique aux mineurs n’est collectée.
 
 ---
