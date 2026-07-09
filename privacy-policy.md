@@ -1,7 +1,7 @@
 
 
 # **Politique de Confidentialité — AboOptiz**  
-Dernière mise à jour : 06/07/2026
+Dernière mise à jour : 10/07/2026
 
 ## **1. Introduction**  
 AboOptiz (« l’Application ») est une application permettant aux utilisateurs de visualiser et gérer leurs abonnements numériques, en commençant par les abonnements Google Play.  

@@ -1,6 +1,6 @@
 # Suppression du compte et des données — AboOptiz
 
-Dernière mise à jour : 06/07/2026
+Dernière mise à jour : 10/07/2026
 
 AboOptiz utilise exclusivement Google OAuth pour l'authentification — aucun mot de passe n'est stocké par l'application.
 
